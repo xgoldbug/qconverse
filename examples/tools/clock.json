@@ -1,0 +1,8 @@
+{
+  "name": "clock",
+  "description": "Get the current date and time on this computer. Use it whenever the answer depends on today's date or the time.",
+  "parameters": {"type": "object", "properties": {}},
+  "run": "python3 clock.py",
+  "approval": "none",
+  "timeout": 5
+}

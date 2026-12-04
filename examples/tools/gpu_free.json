@@ -1,0 +1,14 @@
+{
+  "name": "gpu_free",
+  "description": "Ask the GPUB coordinator when GPUs are free. Use it when someone asks whether a GPU is free, when one opens up, or when a job could run.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "resource": {"type": "string", "description": "a GPU or group name, or \"any\" (default)"},
+      "minutes": {"type": "integer", "description": "how long the job needs, in minutes (default 60)"}
+    }
+  },
+  "run": "python3 gpu_free.py",
+  "approval": "none",
+  "timeout": 15
+}
